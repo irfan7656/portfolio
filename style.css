@@ -1,0 +1,50 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+
+}
+
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    width:80%;
+}
+
+
+h2 {
+    color: #333;
+}
+
+ul {
+    list-style: square;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #333;
+    color: white;
+}
+
+section:hover{
+    color:black;
+    background-color: rgb(15, 239, 239);
+    transform: scale(1.5);
+    text-align: center;
+}
+#click{
+    margin-top : 10px;
+    margin-left: 10px;
+    
+}
